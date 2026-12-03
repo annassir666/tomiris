@@ -71,9 +71,10 @@
   .seal {
     position:absolute; z-index:5; left:50%; top:55%; transform:translate(-50%,-50%);
     width:clamp(40px,12vw,54px); aspect-ratio:1; border-radius:50%; display:grid; place-items:center;
-    background:var(--red); color:#fff0e9; font-size:clamp(20px,6vw,25px);
+    background:var(--red); color:#fff0e9;
     box-shadow:0 0 0 5px rgba(181,31,50,.17); transition:opacity .25s ease;
   }
+  .seal-icon { width:48%; height:48%; fill:none; stroke:currentColor; stroke-linecap:round; stroke-width:1.8; }
   .hint { margin-top:15px; color:#9c8e8b; font:10px Arial,sans-serif; letter-spacing:.15em; text-transform:uppercase; text-align:center; }
   .opened .flap { transform:rotateX(180deg); z-index:1; }
   .opened .letter { transform:translateY(-42%); transition-delay:.3s; }
@@ -150,7 +151,8 @@
           <span class="line"></span>
           <span class="small">открыть внутри</span>
         </div>
-        <div class="flap"></div><div class="front"></div><div class="seal">✳</div>
+        <div class="flap"></div><div class="front"></div>
+        <div class="seal"><svg class="seal-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18M5.64 5.64l12.72 12.72M18.36 5.64 5.64 18.36"/></svg></div>
       </div>
       <div class="hint">Нажми, чтобы открыть</div>
     </div>
